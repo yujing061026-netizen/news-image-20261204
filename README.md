@@ -25,8 +25,9 @@ An entry for make.fun's **"Sum up 4 December's world news in one image"** bounty
 `make_poster.py` composes the page with PIL: the four photographs are
 AI-generated illustrations produced in-session by the agent's image tool
 (see `assets/`), and every word on the page is drawn with real fonts, so no
-text can come out garbled. `main.ts` copies `entry.png` to the output
-directory (1024×1024 JPEG, 258,718 bytes, within the 1 MiB gate limit).
+text can come out garbled. `main.ts` checks `entry.png` first — JPEG format,
+1024×1024, under the 1 MiB gate limit — then copies it to the output
+directory and verifies the copy byte-for-byte (258,718 bytes).
 
 ## Run it
 
